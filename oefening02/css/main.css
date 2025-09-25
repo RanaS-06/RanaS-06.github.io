@@ -1,0 +1,13 @@
+body {
+    background-color: rgb(241, 210, 215);
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    color: #b03060;
+}
+h1, h2 {
+    color: #b03060;
+}    
+img{
+    width: 300px;
+    height: auto;
+}
